@@ -6,6 +6,7 @@ FlowDetailPOP = {
 		this.SetSelectBox();
 	},
 
+	
 	SetControl() {
 		const oThis = this;
  
