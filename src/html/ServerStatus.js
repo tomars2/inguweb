@@ -3,6 +3,7 @@ ServerStatus = {
     cnt: 0, /* 웹소켓 응답 횟수를 계산하기 위한 전역 변수 */
     pollingSecond: 60000, /* 폴링주기 */
 
+    
     /**
      * Entry Point
      */
