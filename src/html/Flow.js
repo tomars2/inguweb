@@ -2,6 +2,7 @@ Flow = {
 	vm: null,
 	projectId: Global.projectId,
 
+	
 	Init(pageParam) {
 		this.SetControl();
 		this.SetServerSelectBox(); 
