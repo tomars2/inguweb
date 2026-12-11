@@ -2,6 +2,7 @@
  * 두 날짜 차이 비교
  * @type {{Month: (function(*, *): *), Second: (function(*, *): number), Minute: (function(*, *): number), Year: (function(*, *): number), Weeks: (function(*, *): number), Day: (function(*, *): number)}}
  */
+
 var DateDiff = {
 	Second: function (d1, d2) {
 		if (typeof(d1) === "string") {
