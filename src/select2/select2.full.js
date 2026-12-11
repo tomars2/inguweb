@@ -51,6 +51,7 @@
 //be followed.
 			/*global setTimeout: false */
 
+			
 			var requirejs, require, define;
 			(function (undef) {
 				var main, req, makeMap, handlers,
